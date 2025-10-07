@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Navbar Example</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+    }
+    
+    .menu-icon {
+      width: 30px;
+      cursor: pointer;
+      margin: 15px;
+    }
+    .menu-icon div {
+      height: 4px;
+      background: black;
+      margin: 6px 0;
+      border-radius: 2px;
+    }
+
+    .side-menu {
+      height: 100%;
+      width: 0;
+      position: fixed;
+      top: 0;
+      left: 0;
+      background-color: #111;
+      overflow-x: hidden;
+      transition: 0.3s;
+      padding-top: 60px;
+    }
+    .side-menu a {
+      padding: 10px 20px;
+      text-decoration: none;
+      font-size: 20px;
+      color: white;
+      display: block;
+      transition: 0.2s;
+    }
+    .side-menu a:hover {
+      background: #575757;
+    }
+  </style>
+</head>
+<body>
+
+ 
+  <div class="menu-icon" onclick="openMenu()">
+    <div></div>
+    <div></div>
+    <div></div>
+    <div></div>
+  </div>
+
+
+  <div id="menu" class="side-menu">
+    <a href="#">Chats</a>
+    <a href="#">Status</a>
+    <a href="#">Calls</a>
+  </div>
+
+  <script>
+    function openMenu() {
+      let menu = document.getElementById("menu");
+      if (menu.style.width === "200px") {
+        menu.style.width = "0";
+      } else {
+        menu.style.width = "200px";
+      }
+    }
+  </script>
+
+</body>
+</html>

@@ -1,0 +1,28 @@
+{"courses":[{
+      "id":1,
+      "name": "HTML",
+      "price": 199,
+      "rating": 4,
+      "image":"/HTML.jpg"
+    },
+    {
+      "id":2,
+      "name": "CSS",
+      "price": 149,
+      "rating": 5,
+      "image": "/CSS.jpg"
+    },
+    {
+      "id":3,
+      "name": "JS",
+      "price": 499,
+      "rating": 4,
+      "image": "/JS.jpg"
+    },
+    {
+      "id":4,
+      "name": "React",
+      "price": 599,
+      "rating": 4,
+      "image": "/JS.jpg"
+    }]}

@@ -1,0 +1,201 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #f0f4f8, #d9e2ec);
+  color: #333;
+  min-height: 100vh;
+  
+}
+
+.navbar {
+  background-color: #2f3e46;
+  color: white;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+}
+
+.navbar .navbar-right {
+  font-size: 24px;
+  font-weight: bold;
+  color: #61dafb;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color:#2f3e46;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 18px;
+  text-transform: uppercase;
+  margin-right: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  cursor: pointer;
+
+
+}
+
+.nav-link {
+  color: #fbf7f7;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-link:hover {
+  color: #61dafb;
+}
+
+
+.nxt-page {
+  text-align: center;
+  padding: 50px 20px;
+  margin-top: 170px;
+  transition: 0.4s;
+ 
+}
+
+.nxt-page h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+  color: blueviolet;
+  text-transform: inherit;
+  font-size: x-large;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+ 
+}
+.nxt-page h2{
+  margin-top: 8px;
+  color:black;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  font-size:larger;
+}
+
+.nxt-page p {
+  font-size: 18px;
+  color: #555;
+  margin-top:8px;
+  font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+  color: rgb(200, 9, 9);
+}
+
+.login-page {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image:-moz-repeating-linear-gradient();
+  margin-left: 135px;
+}
+
+.login-page form {
+  background: linear-gradient(135deg, #1abc9c, #16a085);
+  color: white;
+  width: 450px;
+  padding: 60px 40px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.login-page h2 {
+  font-size: 26px;
+  font-weight: 200px;;
+  margin-bottom: 10px;
+}
+
+.login-page input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+}
+
+.login-page button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+  border: 2px solid white;
+  background: transparent;
+  color: white;
+  font-size: 16px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.7s ease;
+}
+
+.login-page button:hover {
+  background: white;
+  color: #16a085;
+}
+.error {
+  margin-top: 10px;
+  color: #ffdddd;
+  font-size: 14px;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #333;
+  padding: 10px 20px;
+}
+
+.navbar-left {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.navbar-right {
+  display: flex;
+  align-items: center;
+}
+
+.navbar-logo {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.avatar {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #007bff;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 20px;
+}
+
+
+
+
+

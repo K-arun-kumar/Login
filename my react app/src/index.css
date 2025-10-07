@@ -1,0 +1,39 @@
+.card {
+  background: #f4f4f4;
+  border: 1px solid #ccc;
+  padding: 2px;
+  margin: 10px;
+  text-align: center;
+  border-radius: 8px;
+  max-width: 200px;
+  display: inline-block;
+ 
+}
+
+.card img {
+  width: 200px;
+  height: 120px;
+  object-fit: fill;
+}
+.Demo{
+  background-color: aqua;
+  margin:10px;
+  max-width: 200px;
+  text-align: center;
+  margin-left: 750px;
+  margin-top:270px;
+ }
+.Demo button{
+  
+  text-align: center;
+  padding: 3px;
+  margin-bottom: 3px;
+  font-display: block;
+  font-weight: 200;
+  font-size: medium;border-radius: 5px;
+  border: 1px solid black;
+  cursor: pointer;
+
+}
+
+
